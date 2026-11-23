@@ -44,7 +44,7 @@
    "nombre": "Acqua Di Gio Profondo 100 ml",
    "ml": 100,
    "costo": 2099,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/hd2/haa/386579674267678.jpg",
@@ -112,38 +112,12 @@
    "nombre": "Acqua Di Parma Blu Mediterraneo Fico Di Amalfi 180 ml",
    "ml": 180,
    "costo": 2349,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h6d/h4e/522187480498206.jpg",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Acqua-Di-Parma-Blu-Mediterraneo-Fico-Di-Amalfi-180-ml/p/696772",
    "desc": "Las Notas de Salida son toronja (pomelo), bergamota, cidra y limón (lima ácida); las Notas de Corazón son néctar de higo, jazmín y pimienta rosa; las Notas de Fondo son árbol de la higuera, cedro y benjuí.",
-   "tipo": ""
-  },
-  {
-   "codigo": "704879",
-   "nombre": "Acqua Di Parma Blu Mediterraneo Mandarino Di Sicilia 100 ml",
-   "ml": 100,
-   "costo": 1849,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h7d/h5b/484393932980254.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Acqua-Di-Parma-Blu-Mediterraneo-Mandarino-Di-Sicilia-100-ml/p/704879",
-   "desc": "Las notas de salida son mandarina verde, naranja sanguina, bergamota y limón (lima ácida); las notas de corazón son petit grain y Spearmint; las notas de Fondo son almizcle, cedro y pachulí.",
-   "tipo": "EDT"
-  },
-  {
-   "codigo": "696775",
-   "nombre": "Acqua Di Parma Blu Mediterraneo Mandarino Di Sicilia 180 ml",
-   "ml": 180,
-   "costo": 1999,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h74/heb/384372750778398.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Acqua-Di-Parma-Blu-Mediterraneo-Mandarino-Di-Sicilia-180-ml/p/696775",
-   "desc": "Las Notas de Salida son mandarina verde, naranja sanguina, bergamota y limón (lima ácida); las Notas de Corazón son Spearmint y petit grain; las Notas de Fondo son almizcle, cedro y pachulí.",
    "tipo": ""
   },
   {
@@ -225,19 +199,6 @@
    "tipo": "EDC"
   },
   {
-   "codigo": "696774",
-   "nombre": "Acqua Di Parma Colonia Intensa 180 ml",
-   "ml": 180,
-   "costo": 2499,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hfe/hbb/384372746977310.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Acqua-Di-Parma-Colonia-Intensa-180-ml/p/696774",
-   "desc": "La Nota de Salida es cítricos; las Notas de Corazón son madera de oud, cilantro y flor de cuaba blanca (madera de amyris); las Notas de Fondo son cuero y almizcle.",
-   "tipo": ""
-  },
-  {
    "codigo": "696779",
    "nombre": "Acqua Di Parma Colonia Pura 180 ml",
    "ml": 180,
@@ -306,22 +267,6 @@
    "tipo": "EDP"
   },
   {
-   "codigo": "671612",
-   "nombre": "Acqua Di Parma Oud 180 ml",
-   "ml": 180,
-   "costo": 3799,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hcb/h90/99096929009694.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Acqua-Di-Parma-Oud-180-ml/p/671612",
-   "antes": 5149,
-   "liverpool": "ACQUA DI PARMA Eau de parfum Oud para hombre",
-   "ref_fecha": "2026-11-09",
-   "desc": "Oud Eau de Parfum de Acqua di Parma es una fragancia de la familia olfativa Oriental Amaderada para Hombres. Disfruta de sus notas: Salida: naranja y bergamota de Calabria Corazón: flor de cuaba blanca, cilantro y madera de oud Fondo: sándalo, cuero, cedro, pachulí y almizcle",
-   "tipo": "EDP"
-  },
-  {
    "codigo": "671451",
    "nombre": "Acqua Di Parma Peonia 100 ml",
    "ml": 100,
@@ -332,19 +277,6 @@
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h4d/h44/99096910069790.jpg",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Acqua-Di-Parma-Peonia-100-ml/p/671451",
    "desc": "Peonia Nobile de Acqua di Parma es una fragancia de la familia olfativa Floral para Mujeres. Peonia Nobile se lanzó en 2016. La fragancia contiene pimienta negra, frambuesa, peonía, geranio, rosa turca, fresia, ámbar, pachulí y almizcle.",
-   "tipo": "EDP"
-  },
-  {
-   "codigo": "672975",
-   "nombre": "Acqua Di Parma Quercia 100 ml",
-   "ml": 100,
-   "costo": 2849,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hf8/h1a/104622302756894.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Acqua-Di-Parma-Quercia-100-ml/p/672975",
-   "desc": "Quercia Eau de Parfum de Acqua di Parma es una fragancia de la familia olfativa Amaderada Aromática para Hombres. Disfruta de sus notas: Salida: limón, bergamota de Calabria, petit grain y pimienta rosa Corazón: cardamomo, geranio y cedro Fondo: haba tonka, pachulí y musgo.",
    "tipo": "EDP"
   },
   {
@@ -564,7 +496,7 @@
    "nombre": "Adolfo Dominguez Vetiver Terra 120 ml",
    "ml": 120,
    "costo": 799,
-   "existencia": 0,
+   "existencia": 1,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/hfe/h7d/520116238909470.jpg",
@@ -580,7 +512,7 @@
    "nombre": "Afnan 9Am 100 ml",
    "ml": 100,
    "costo": 499,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h6e/hfd/420616716484638.jpg",
@@ -792,6 +724,19 @@
    "tipo": "EDP"
   },
   {
+   "codigo": "701480",
+   "nombre": "Amouage Guidance 46 Extracto De Perfume 100 ml",
+   "ml": 100,
+   "costo": 0,
+   "existencia": 0,
+   "dama": 1,
+   "caballero": 1,
+   "foto": "https://www.costco.com.mx/medias/sys_master/products/hf2/h57/420616839725086.jpg",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Amouage-Guidance-46-Extracto-De-Perfume-100-ml/p/701480",
+   "desc": "Las Notas de Salida son agua de rosas, pera, avellana, almendra amarga, Incienso y pimienta rosa; las Notas de Corazón son rosa, osmanto (olivo oloroso), azafrán y jazmín sambac (sampaguita); las Notas de Fondo son sándalo, Akigalawood, vainilla, almizcle ambreta, Georgywood, ámbar gris, ládano y cipriol (nagarmota).",
+   "tipo": ""
+  },
+  {
    "codigo": "681753",
    "nombre": "Anais Anais 100 ml",
    "ml": 100,
@@ -831,22 +776,6 @@
    "tipo": ""
   },
   {
-   "codigo": "701451",
-   "nombre": "Ariana Grande Moonlight 100 ml",
-   "ml": 100,
-   "costo": 0,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h75/hb9/420616739061790.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Ariana-Grande-Moonlight-100-ml/p/701451",
-   "desc": "Las notas de salida son grosellas negras y ciruela; las notas de corazón son malvavisco (bombón) y peonía; las notas de fondo son ámbar, sándalo y vainilla.",
-   "tipo": "",
-   "antes": 1500,
-   "liverpool": "ARIANA GRANDE Eau de parfum Moonlight para mujer",
-   "ref_fecha": "2026-11-17"
-  },
-  {
    "codigo": "686466",
    "nombre": "Ariana Grande R.E.M.",
    "ml": null,
@@ -882,7 +811,7 @@
    "nombre": "Ariana Grande Thank U Next 100 ml",
    "ml": 100,
    "costo": 849,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/hfd/hd1/363028962508830.jpg",
@@ -1009,24 +938,11 @@
    "tipo": "EDP"
   },
   {
-   "codigo": "701437",
-   "nombre": "Armaf Island Bliss Delights 100 ml",
-   "ml": 100,
-   "costo": 899,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hc3/h5f/420616719073310.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Armaf-Island-Bliss-Delights-100-ml/p/701437",
-   "desc": "Las notas de salida son bayas silvestres y notas verdes; las notas de corazón son coco, flor de azahar del naranjo, nenúfar (lirio de agua) y Lactonas; las notas de fondo son vainilla, haba tonka y almizcle.",
-   "tipo": ""
-  },
-  {
    "codigo": "693770",
    "nombre": "Armaf Odyssey Homme 100 ml",
    "ml": 100,
    "costo": 599,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/haa/hc2/346414756855838.jpg",
@@ -1077,19 +993,6 @@
    "tipo": "EDP"
   },
   {
-   "codigo": "686426",
-   "nombre": "Armaf Odyssey Mega 200 ml",
-   "ml": 200,
-   "costo": 1149,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h36/haa/245742989836318.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Armaf-Odyssey-Mega-200-ml/p/686426",
-   "desc": "Las Notas de Salida son naranja, bergamota, jengibre, limón (lima ácida) y menta; las Notas de Corazón son piña, geranio, enebro de Virginia y salvia; las Notas de Fondo son haba tonka, cedro, almizcle y vetiver.",
-   "tipo": ""
-  },
-  {
    "codigo": "686428",
    "nombre": "Armaf Odyssey Tyrant 100 ml",
    "ml": 100,
@@ -1133,7 +1036,7 @@
    "nombre": "Armani Code 75 ml",
    "ml": 75,
    "costo": 1599,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/hcc/h04/386579655983134.jpg",
@@ -1313,7 +1216,7 @@
    "nombre": "Bharara Champagne Blue 100 ml",
    "ml": 100,
    "costo": 399,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h18/h5e/470884531699742.jpg",
@@ -1485,22 +1388,6 @@
    "ref_fecha": "2026-11-09",
    "desc": "Las Notas de Salida son lichi, ruibarbo, bergamota y nuez moscada; las Notas de Corazón son rosa turca, peonía, almizcle, petalia y vainilla; las Notas de Fondo son cachemira, incienso, cedro y vetiver de Haití.",
    "tipo": ""
-  },
-  {
-   "codigo": "682919",
-   "nombre": "Bharara Viking Dubai 100 ml",
-   "ml": 100,
-   "costo": 0,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h04/h6b/189581867155486.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Bharara-Viking-Dubai-100-ml/p/682919",
-   "desc": "La apertura de esta fragancia está llena de energía, gracias a la fusión perfecta de bergamota, naranja dulce, limón, pomelo y jengibre. Este cóctel de cítricos y especias te envuelve en una sensación de frescura y vitalidad. A medida que la fragancia evoluciona, descubrirás un corazón rico y complejo de madera de cachemira, magnolia blanca, violeta y haba tonka. Estas notas amaderadas y florales añaden profundidad y misterio a la fragancia, atrapando la atención de aquellos que lo perciben. La base de esta cautivadora fragancia cuenta con notas de ambroxina terrosa y sensual, pachulí, beriberi y almizcle blanco. Estos ingredientes otorgan un toque seductor y duradero a la fragancia.",
-   "tipo": "",
-   "antes": 1885,
-   "liverpool": "BHARARA Perfume Viking Dubai para hombre",
-   "ref_fecha": "2026-11-19"
   },
   {
    "codigo": "676766",
@@ -1751,46 +1638,17 @@
    "tipo": "EDT"
   },
   {
-   "codigo": "702527",
-   "nombre": "Bvlgari Amethyste 100 ml",
-   "ml": 100,
-   "costo": 1999,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h89/h57/438561474838558.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Bvlgari-Amethyste-100-ml/p/702527",
-   "desc": "Las Notas de Salida son notas verdes y toronja (pomelo) rosada; las Notas de Corazón son iris y rosa de Bulgaria (rosa Damascena de Bulgaria); las Notas de Fondo son heliotropo y notas amaderadas.",
-   "tipo": "EDT"
-  },
-  {
    "codigo": "702533",
    "nombre": "Bvlgari Omnia Crystalline 100 ml",
    "ml": 100,
    "costo": 2399,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h11/ha4/438561483489310.jpg",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Bvlgari-Omnia-Crystalline-100-ml/p/702533",
    "desc": "Las Notas de Salida son bambú y pera; las Notas de Corazón son flor de loto, té y casia; las Notas de Fondo son almizcle, madera de gaiac y musgo de roble.",
    "tipo": "EDP",
-   "antes": 3100,
-   "liverpool": "BVLGARI Eau de toilette Omnia Crystalline para mujer",
-   "ref_fecha": "2026-11-10"
-  },
-  {
-   "codigo": "702528",
-   "nombre": "Bvlgari Omnia Crystalline 100 ml",
-   "ml": 100,
-   "costo": 1899,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h39/h94/438561475690526.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Bvlgari-Omnia-Crystalline-100-ml/p/702528",
-   "desc": "Las Notas de Salida son bambú y pera; las Notas de Corazón son flor de loto, té y casia; las Notas de Fondo son almizcle, madera de gaiac y musgo de roble.",
-   "tipo": "EDT",
    "antes": 3100,
    "liverpool": "BVLGARI Eau de toilette Omnia Crystalline para mujer",
    "ref_fecha": "2026-11-10"
@@ -1999,19 +1857,6 @@
    "tipo": "EDT"
   },
   {
-   "codigo": "643768",
-   "nombre": "Calvin Klein Free 100 ml",
-   "ml": 100,
-   "costo": 599,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h38/h2c/10768797368350.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Calvin-Klein-Free-100-ml/p/643768",
-   "desc": "CK Free se lanzó en 2009. CK Free fue creada por Rodrigo Flores-Roux y Ellen Molner. Las Notas de Salida son ajenjo (absenta), anís estrellado, bayas de enebro y yaca; las Notas de Corazón son gamuza, café, tabaco y buchú; las Notas de Fondo son roble, cedro de Virginia, pachulí y notas amaderadas.",
-   "tipo": "EDT"
-  },
-  {
    "codigo": "681756",
    "nombre": "Calvin Klein IN 2U 150 ml",
    "ml": 150,
@@ -2211,19 +2056,6 @@
    "ref_fecha": "2026-11-09",
    "desc": "212 Heroes de Carolina Herrera es una fragancia de la familia olfativa Aromática Frutal para Hombres. Disfruta de sus notas: Salida: pera, jengibre y marihuana Corazón: geranio y salvia Fondo: almizcle y cuero.",
    "tipo": "EDT"
-  },
-  {
-   "codigo": "706863",
-   "nombre": "Carolina Herrera 212 Men",
-   "ml": null,
-   "costo": 1599,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hae/hd7/523359377195038.jpg",
-   "url": "https://www.costco.com.mx/c/Carolina-Herrera-212-Men/p/706863",
-   "desc": "",
-   "tipo": ""
   },
   {
    "codigo": "525045",
@@ -2897,19 +2729,6 @@
    "tipo": "EDP"
   },
   {
-   "codigo": "673006",
-   "nombre": "Creed Acqua Originale Aberdeen Lavander 100 ml",
-   "ml": 100,
-   "costo": 5999,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h13/h98/116002530000926.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Creed-Acqua-Originale-Aberdeen-Lavander-100-ml/p/673006",
-   "desc": "Aberdeen Lavender de Creed es una fragancia de la familia olfativa Ámbar Fougère para Hombres y Mujeres. Disfruta de sus notas: Salida: romero, abrótano, bergamota y limón Corazón: lavanda, azucena, nardos y rosa Fondo: pachulí, cuero y vetiver.",
-   "tipo": "EDP"
-  },
-  {
    "codigo": "628247",
    "nombre": "DKNY Be Delicious 100ml",
    "ml": 100,
@@ -2937,22 +2756,6 @@
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/DKNY-Be-Delicious-Fresh-Blossom-100-ml/p/682933",
    "desc": "Las Notas de Salida son toronja (pomelo), chabacano y casis (grosellero negro); las Notas de Corazón son rosa, lirio de los valles (muguete) y jazmín; las Notas de Fondo son manzana roja y notas amaderadas.",
    "tipo": ""
-  },
-  {
-   "codigo": "702534",
-   "nombre": "DKNY Be Delicious Ice Pop Berry Bliss 50 ml",
-   "ml": 50,
-   "costo": 599,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h48/h97/438561485062174.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/DKNY-Be-Delicious-Ice-Pop-Berry-Bliss-50-ml/p/702534",
-   "desc": "Las Notas de Salida son mango, menta y flor del almendro; las Notas de Corazón son fresa, frambuesa, azucena y fresia; las Notas de Fondo son algodón de azúcar, coco y sándalo.",
-   "antes": 1499,
-   "liverpool": "DKNY Eau de parfum Be Delicious Ice Pop Berry Bliss para mujer",
-   "ref_fecha": "2026-11-06",
-   "tipo": "EDP"
   },
   {
    "codigo": "643190",
@@ -3013,22 +2816,6 @@
    "tipo": ""
   },
   {
-   "codigo": "702531",
-   "nombre": "Davidoff Cool Water Sea Rose 100 ml",
-   "ml": 100,
-   "costo": 399,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h22/hc5/438561480474654.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Davidoff-Cool-Water-Sea-Rose-100-ml/p/702531",
-   "desc": "La Nota de Salida es mandarina; la Nota de Corazón es rosa; la Nota de Fondo es cachemira.",
-   "tipo": "EDT",
-   "antes": 604,
-   "liverpool": "DAVIDOFF Eau de toilette Cool Water Sea Rose para mujer",
-   "ref_fecha": "2026-11-10"
-  },
-  {
    "codigo": "628229",
    "nombre": "Davidoff Cool Water men 125 ml",
    "ml": 125,
@@ -3065,7 +2852,7 @@
    "nombre": "Delroba Mystique Mirage 100 ml",
    "ml": 100,
    "costo": 999,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h6b/h40/349262739767326.jpg",
@@ -3325,27 +3112,11 @@
    "tipo": "EDT"
   },
   {
-   "codigo": "695783",
-   "nombre": "Dolce & Gabbana Light Blue 200 ml",
-   "ml": 200,
-   "costo": 1649,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hda/h94/367525744803870.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Dolce-Gabbana-Light-Blue-200-ml/p/695783",
-   "antes": 3250,
-   "liverpool": "DOLCE&GABBANA Eau de toilette Light Blue para mujer",
-   "ref_fecha": "2026-11-09",
-   "desc": "Las Notas de Salida son limón siciliano (lima siciliana), manzana Granny Smith, cedro y campanilla; las Notas de Corazón son bambú, jazmín y rosa; las Notas de Fondo son cedro, almizcle y ámbar.",
-   "tipo": ""
-  },
-  {
    "codigo": "702494",
    "nombre": "Dolce & Gabbana Light Blue 200 ml",
    "ml": 200,
    "costo": 1449,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h2a/hc5/438561356021790.jpg",
@@ -3611,19 +3382,6 @@
    "tipo": ""
   },
   {
-   "codigo": "696975",
-   "nombre": "Emporio Armani Stronger With You Parfum 100 ml",
-   "ml": 100,
-   "costo": 1999,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h6d/h0a/386579609321502.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Emporio-Armani-Stronger-With-You-Parfum-100-ml/p/696975",
-   "desc": "Las Notas de Salida son pimienta rosa y mandarina; las Notas de Corazón son lavanda y salvia; las Notas de Fondo son castaña y vainilla.",
-   "tipo": ""
-  },
-  {
    "codigo": "695777",
    "nombre": "Eternity 200 ml",
    "ml": 200,
@@ -3653,8 +3411,8 @@
    "codigo": "706856",
    "nombre": "Ex Nihilo My Sweetest Morphine 100 ml",
    "ml": 100,
-   "costo": 0,
-   "existencia": 0,
+   "costo": 4499,
+   "existencia": 1,
    "dama": 1,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h78/ha6/523359389057054.jpg",
@@ -3667,7 +3425,7 @@
    "nombre": "Ferragamo Amo Per Lei 100 ml",
    "ml": 100,
    "costo": 649,
-   "existencia": 0,
+   "existencia": 1,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h5f/h7e/386579732463646.jpg",
@@ -3862,7 +3620,7 @@
    "nombre": "Ferragamo Subtil 100 ml",
    "ml": 100,
    "costo": 419,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h23/h26/386579728728094.jpg",
@@ -4027,7 +3785,7 @@
    "nombre": "Giorgio Armani Sí Passione 100 ml",
    "ml": 100,
    "costo": 2299,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h7a/h3d/15636909359134.jpg",
@@ -4101,7 +3859,7 @@
    "nombre": "Givenchy Irresistible Nude Velvet 80 ml",
    "ml": 80,
    "costo": 1599,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h98/ha8/523359292981278.jpg",
@@ -4111,19 +3869,6 @@
    "antes": 2370,
    "liverpool": "GIVENCHY Eau de parfum Irresistible Nude Velvet para mujer",
    "ref_fecha": "2026-11-10"
-  },
-  {
-   "codigo": "706858",
-   "nombre": "Goldfielbanks Purple Suede 100 ml",
-   "ml": 100,
-   "costo": 3499,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h9f/h00/523359385976862.jpg",
-   "url": "https://www.costco.com.mx/c/Goldfielbanks-Purple-Suede-100-ml/p/706858",
-   "desc": "",
-   "tipo": ""
   },
   {
    "codigo": "628271",
@@ -4159,7 +3904,7 @@
    "nombre": "Guerlain L'Instant 75 ml",
    "ml": 75,
    "costo": 1099,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h86/h08/155946345332766.jpg",
@@ -4192,20 +3937,6 @@
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Guerlain-LHomme-Ideal-100ml/p/639017",
    "ref_revisar": "concentración distinta a la de Liverpool",
    "desc": "L´Homme Ideal es la fragancia amaderada para caballero de Guerlain, disfruta de sus notas:Notas de Salida cítricos, romero, flor de azahar del naranjo y naranja amarga.Notas de corazón almendra y haba tonka.Notas de Fondo cuero , cedro y vetiver.",
-   "tipo": "EDT"
-  },
-  {
-   "codigo": "645760",
-   "nombre": "Guerlain Shalimar 90 ml",
-   "ml": 90,
-   "costo": 949,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h19/h1e/10770823544862.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Guerlain-Shalimar-90-ml/p/645760",
-   "ref_revisar": "concentración distinta a la de Liverpool",
-   "desc": "Shalimar es la fragancia oriental para dama de Guerlain, disfruta de sus notas:Las Notas de Salida son notas florales y bergamota.Las Notas de Corazón son iris , jazmín y rosa.Las Notas de Fondo son vainilla y haba tonka.",
    "tipo": "EDT"
   },
   {
@@ -4376,7 +4107,7 @@
    "nombre": "Hugo Boss Bottled Night 100 ml",
    "ml": 100,
    "costo": 899,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h26/h76/10770818629662.jpg",
@@ -4725,6 +4456,22 @@
    "tipo": ""
   },
   {
+   "codigo": "702508",
+   "nombre": "Jean Paul Gaultier Le Beau 125 ml",
+   "ml": 125,
+   "costo": 1649,
+   "existencia": 1,
+   "dama": 0,
+   "caballero": 1,
+   "foto": "https://www.costco.com.mx/medias/sys_master/products/h86/heb/438561411006494.jpg",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Jean-Paul-Gaultier-Le-Beau-125-ml/p/702508",
+   "desc": "La Nota de Salida es bergamota; la Nota de Corazón es coco; la Nota de Fondo es haba tonka.",
+   "tipo": "EDT",
+   "antes": 3050,
+   "liverpool": "JEAN PAUL GAULTIER Eau de toilette Le Beau para hombre",
+   "ref_fecha": "2026-11-23"
+  },
+  {
    "codigo": "697050",
    "nombre": "Jean Paul Gaultier Le Beau Paradise Garden 125 ml",
    "ml": 125,
@@ -4771,6 +4518,19 @@
    "ref_fecha": "2026-11-09",
    "desc": "Le Male de Jean Paul Gaultier es una fragancia de la familia olfativa Oriental Fougère para Hombres. Disfruta de sus notas: Salida: abrótano, lavanda, menta, bergamota y cardamomo Corazón: alcaravea, flor de azahar del naranjo y canela Fondo: sándalo, haba tonka, ámbar, vainilla y cedro.",
    "tipo": "EDT"
+  },
+  {
+   "codigo": "694992",
+   "nombre": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml",
+   "ml": 125,
+   "costo": 0,
+   "existencia": 0,
+   "dama": 0,
+   "caballero": 1,
+   "foto": "https://www.costco.com.mx/medias/sys_master/products/h38/hfa/363028896972830.jpg",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Jean-Paul-Gaultier-Le-Male-Elixir-Parfum-125-ml/p/694992",
+   "desc": "",
+   "tipo": "EDP"
   },
   {
    "codigo": "695800",
@@ -4887,7 +4647,7 @@
    "nombre": "Jeroboam Oriento 30 ml Extracto De Perfume",
    "ml": 30,
    "costo": 1999,
-   "existencia": 0,
+   "existencia": 1,
    "dama": 1,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h11/h26/484393937698846.jpg",
@@ -5238,19 +4998,6 @@
    "tipo": ""
   },
   {
-   "codigo": "693752",
-   "nombre": "Lacoste Booster 125 ml",
-   "ml": 125,
-   "costo": 1149,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h16/hdc/346414692466718.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Lacoste-Booster-125-ml/p/693752",
-   "desc": "• Notas de Salida: Eucalipto, Menta Picante, Toronja (Pomelo) y Naranja. • Notas de Corazón: Albahaca, Lavanda, Gálbano, Chile (Ají) y Nuez Moscada. • Notas de Fondo: Vetiver, Sándalo y Cedro.",
-   "tipo": "EDT"
-  },
-  {
    "codigo": "640068",
    "nombre": "Lacoste Essential 125 ml",
    "ml": 125,
@@ -5336,7 +5083,7 @@
    "nombre": "Lacoste Rose 100 ml",
    "ml": 100,
    "costo": 1299,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h6a/h5c/168570955759646.jpg",
@@ -5475,7 +5222,7 @@
    "nombre": "Lancome La Vie Est Belle L'Elixir 100 ml",
    "ml": 100,
    "costo": 2699,
-   "existencia": 0,
+   "existencia": 1,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h9c/hba/367525842583582.jpg",
@@ -5511,22 +5258,6 @@
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Lancome-Poeme-100ml/p/653646",
    "desc": "Poeme es la fragancia de Lancome lanzada en 1995. Disfruta sus notas: Salida:grosellas negras, amapola azul del Himalaya, ciruela, notas verdes, mandarina, narciso, durazno (melocotón), bergamota y datura. Corazón:mimosa, cuero , flor de azahar del naranjo, fresia, jazmín, heliotropo, ylang-ylang, flor de vainilla, nardos y rosa. Fondo:haba tonka, ámbar, almizcle, vainilla, flor de azahar del naranjo y cedro.",
    "tipo": "EDP"
-  },
-  {
-   "codigo": "617765",
-   "nombre": "Lancome Tresor 100 ml",
-   "ml": 100,
-   "costo": 0,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/haa/hc6/12053669412894.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Lancome-Tresor-100-ml/p/617765",
-   "desc": "El concepto de esta fragancia se basa en un ideal de una mujer romántica, sensual y emocional. Isabella Rosellini, modelo estrella de Lancôme, fue la encargada de dar a conocer este perfume. Fue escogida por ser cercana, sencilla, fuera del tiempo y eternamente femenina. Logró transmitir y compartir la emoción de un encuentro amoroso durante el lanzamiento. Actualmente, Inés Sastre, modelo de Lancôme, le da un segundo giro a la fragancia compartiendo la emoción de los \"momentos importantes\", con risas y lágrimas. El perfumista creador, Sophia Grosjman es especialista de aromas de rosa. En un principio, creó este perfume para ella, para que dé \"ganas de abrazar\". Sedujo a Lancôme cuyo emblema es la rosa. Su inmenso éxito mundial y la imagen de un perfume para una misma y no para los demás, marcó un cambio en la perfumería de los años 90. Disfruta de sus notas: Salida: Piña, lila, durazno ",
-   "tipo": "EDP",
-   "antes": 3790,
-   "liverpool": "LANCOME Eau de parfum Tresor para mujer",
-   "ref_fecha": "2026-11-19"
   },
   {
    "codigo": "682342",
@@ -5639,19 +5370,6 @@
    "tipo": "EDP"
   },
   {
-   "codigo": "680693",
-   "nombre": "Lattafa Fakhar 100 ml",
-   "ml": 100,
-   "costo": 649,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hbe/hf0/169351788560414.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Lattafa-Fakhar-100-ml/p/680693",
-   "desc": "Fakhar Rose de Lattafa Perfumes es una fragancia de la familia olfativa Floral para Mujeres. Disfruta de sus notas: Salida: frutas, azucena, granada y aldehídos Corazón: nardos, jazmín, gardenia, ylang-ylang, madreselva, peonía y rosa Fondo: vainilla, ambroxan, almizcle blanco y sándalo.",
-   "tipo": "EDP"
-  },
-  {
    "codigo": "680692",
    "nombre": "Lattafa Fakhar 100 ml",
    "ml": 100,
@@ -5711,7 +5429,7 @@
    "nombre": "Lattafa Oud Mood Elixir 100 ml",
    "ml": 100,
    "costo": 249,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/hb9/h85/223982816591902.jpg",
@@ -5743,19 +5461,6 @@
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h72/h57/420616821375006.jpg",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Lattafa-Pride-Ajwaa-90-ml/p/701460",
    "desc": "Las Notas de Salida son dátiles, elemí, limón (lima ácida) y bergamota; las Notas de Corazón son regaliz y mirra; las Notas de Fondo son benjuí y incienso.",
-   "tipo": "EDP"
-  },
-  {
-   "codigo": "702514",
-   "nombre": "Lattafa Pride Ansaam Gold 100 ml",
-   "ml": 100,
-   "costo": 449,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hb7/h2c/438561420902430.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Lattafa-Pride-Ansaam-Gold-100-ml/p/702514",
-   "desc": "Las Notas de Salida son mandarina y pera; las Notas de Corazón son notas dulces, jazmín y rosa; las Notas de Fondo son almizcle, vainilla y frambuesa.",
    "tipo": "EDP"
   },
   {
@@ -5850,7 +5555,7 @@
    "nombre": "Lattafa Yara 100 ml",
    "ml": 100,
    "costo": 449,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h0b/ha6/484393955393566.jpg",
@@ -5866,7 +5571,7 @@
    "nombre": "Lattafa Yara 50 ml",
    "ml": 50,
    "costo": 159,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h78/h08/386580064370718.jpg",
@@ -5968,6 +5673,19 @@
    "tipo": ""
   },
   {
+   "codigo": "701485",
+   "nombre": "Matiere Vanilla Powder 100 ml",
+   "ml": 100,
+   "costo": 0,
+   "existencia": 0,
+   "dama": 1,
+   "caballero": 1,
+   "foto": "https://www.costco.com.mx/medias/sys_master/products/h45/he0/420616848441374.jpg",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Matiere-Vanilla-Powder-100-ml/p/701485",
+   "desc": "Las Notas de Salida son Coconut Powder y heliotropo; la Nota de Corazón es vainilla de Madagascar; las Notas de Fondo son absoluto de vainilla, almizcle blanco, almizcle, palo santo, Lactonas y coco.",
+   "tipo": ""
+  },
+  {
    "codigo": "673765",
    "nombre": "Michael Kors Gorgeous 100 ml",
    "ml": 100,
@@ -6026,31 +5744,6 @@
    "liverpool": "MICHAEL KORS Eau de parfum Sexy Amber para mujer",
    "ref_fecha": "2026-11-09",
    "desc": "La fragrancia contiene ámbar, flores blancas y sándalo.",
-   "tipo": "EDP"
-  },
-  {
-   "codigo": "692973",
-   "nombre": "Michael Kors Wonderlust Great Scape 100 ml",
-   "ml": 100,
-   "costo": 1199,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h17/hf4/314760274640926.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Michael-Kors-Wonderlust-Great-Scape-100-ml/p/692973",
-   "desc": "Las Notas de Salida son leche de almendras, bergamota y pimienta rosa; las Notas de Corazón son heliotropo, jazmín sambac (sampaguita) y clavel; las Notas de Fondo son benjuí, sándalo y madera de cachemira.",
-   "tipo": ""
-  },
-  {
-   "codigo": "694994",
-   "nombre": "Moncler Haute Montagne 100 ml",
-   "ml": 100,
-   "costo": 2999,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/ha4/h57/363028901003294.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Moncler-Haute-Montagne-100-ml/p/694994",
    "tipo": "EDP"
   },
   {
@@ -6148,19 +5841,6 @@
    "liverpool": "MONTBLANC Eau de parfum Explorer para hombre",
    "ref_fecha": "2026-11-09",
    "desc": "Explorer de Montblanc es una fragancia de la familia olfativa Amaderada Aromática para Hombres. Disfruta de sus notas: Salida: Bergamota, pimienta rosa y esclarea. Corazón: Cuero y vetiver de Haití. Fondo: Hojas de pachulí de Indonesia, vaina de cacao, Akigalawood y ambroxan.",
-   "tipo": "EDP"
-  },
-  {
-   "codigo": "688794",
-   "nombre": "Montblanc Explorer Platinum 100 ml",
-   "ml": 100,
-   "costo": 0,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hbe/he0/277728617463838.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Montblanc-Explorer-Platinum-100-ml/p/688794",
-   "desc": "La Nota de Salida es hojas de violeta; la Nota de Corazón es esclarea; la Nota de Fondo es cedro.",
    "tipo": "EDP"
   },
   {
@@ -6309,19 +5989,6 @@
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h3c/hfc/189581935280158.jpg",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Montblanc-Signature-Absolue-90-ml/p/682972",
    "desc": "Las notas de salida son pera, mandarina y pimienta rosa; las notas de corazón son ylang-ylang, frangipani (plumeria, plumaria, atapaima) y nardos; las notas de fondo son haba tonka y cedro.",
-   "tipo": ""
-  },
-  {
-   "codigo": "695818",
-   "nombre": "Montblanc Vetiver Glacier 125 ml",
-   "ml": 125,
-   "costo": 1299,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h85/hb5/367525852610590.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Montblanc-Vetiver-Glacier-125-ml/p/695818",
-   "desc": "La Nota de Salida es vetiver; la Nota de Corazón es enebro de Virginia; la Nota de Fondo es sándalo.",
    "tipo": ""
   },
   {
@@ -6608,32 +6275,6 @@
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Nautica-Voyage-N-83-100ml/p/656339",
    "desc": "Disfruta de sus notas: Salida: Notas marinas, menta picante y petit grain. Corazón: Cardamomo, nuez moscada y lavanda Fondo: Almizcle, sándalo y cedro.",
    "tipo": "EDT"
-  },
-  {
-   "codigo": "656337",
-   "nombre": "Nautica Voyage Sport 100 ml",
-   "ml": 100,
-   "costo": 349,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/ha5/h5d/15654548799518.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Nautica-Voyage-Sport-100-ml/p/656337",
-   "desc": "Disfruta de sus notas: Salida: Notas marinas, sal de mar, cítricos y cilantro. Corazón: Manzana, pimiento verde, hojas de palmera y geranio. Fondo: Secuoya roja brasileña, almizcle, vetiver y pachulí.",
-   "tipo": "EDT"
-  },
-  {
-   "codigo": "704884",
-   "nombre": "Nishane Favonius 50 ml Extracto De Perfume",
-   "ml": 50,
-   "costo": 4599,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/had/h09/484393941467166.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Nishane-Favonius-50-ml-Extracto-De-Perfume/p/704884",
-   "desc": "Las notas de salida son lichi, incienso, pimienta rosa y bergamota; las notas de corazón son rosa, cipriol (nagarmota), esclarea, abrótano y geranio; las notas de Fondo son madera de oud, incienso, pachulí, cedro y sándalo.",
-   "tipo": "Parfum"
   },
   {
    "codigo": "701562",
@@ -7194,19 +6835,6 @@
    "tipo": "EDP"
   },
   {
-   "codigo": "696817",
-   "nombre": "Parfums De Marly Cassili 75 ml",
-   "ml": 75,
-   "costo": 3959,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h8a/hb8/384372830142494.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Parfums-De-Marly-Cassili-75-ml/p/696817",
-   "desc": "Notas de Salida: Grosella roja, rosa búlgara y flores blancas transparentes. • Notas de Corazón: Acuerdo de ciruela, absoluto de mimosa, plumería y pétalos. • Notas de Fondo: Sándalo, haba tonka y vaina de vainilla.",
-   "tipo": ""
-  },
-  {
    "codigo": "696822",
    "nombre": "Parfums De Marly Darcy 75 ml",
    "ml": 75,
@@ -7217,19 +6845,6 @@
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h08/h90/384372841021470.jpg",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Parfums-De-Marly-Darcy-75-ml/p/696822",
    "desc": "Las Notas de Salida son cítricos, naranja y limón (lima ácida); las Notas de Corazón son rosa y jazmín; las Notas de Fondo son pachulí, notas dulces, almizcle blanco y notas amaderadas.",
-   "tipo": "EDP"
-  },
-  {
-   "codigo": "704875",
-   "nombre": "Parfums De Marly Palatine 75 ml",
-   "ml": 75,
-   "costo": 4999,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h16/h0f/484393923018782.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Parfums-De-Marly-Palatine-75-ml/p/704875",
-   "desc": "Las notas de salida son pera, bergamota y mandarina; las notas de corazón son violeta, notas florales y lavanda; las notas de Fondo son almizcle, sándalo, vainilla y pachulí.",
    "tipo": "EDP"
   },
   {
@@ -7417,7 +7032,7 @@
    "nombre": "Ph Tubereuse & Ylang De Pashmina 100 ml",
    "ml": 100,
    "costo": 1599,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h4c/h6f/520288572178462.jpg",
@@ -7463,22 +7078,6 @@
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Prada-Infusions-Amande-100-ml/p/670438",
    "desc": "Disfruta sus notas: Salida: almendra amarga, heliotropo. Corazón: mandarina, haba tonka absoluta. Fondo: anís estrellado, almizcle.",
    "tipo": "EDP"
-  },
-  {
-   "codigo": "673036",
-   "nombre": "Prada Luna Rossa Carbon 100 ml",
-   "ml": 100,
-   "costo": 1399,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h65/hff/104956715139102.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Prada-Luna-Rossa-Carbon-100-ml/p/673036",
-   "desc": "Luna Rossa Carbon de Prada es una fragancia de la familia olfativa Aromática Fougère para Hombres. Disfruta de sus notas: Salida: bergamota y pimienta Corazón: lavanda, tintura de tierra, notas acuosas, notas metálicas y carbón Fondo: pachulí y ambroxan.",
-   "tipo": "EDT",
-   "antes": 3760,
-   "liverpool": "PRADA Eau de parfum Luna Rossa Carbon para hombre",
-   "ref_fecha": "2026-11-10"
   },
   {
    "codigo": "694241",
@@ -7620,7 +7219,7 @@
    "nombre": "Ralph Lauren Polo Black 125ml",
    "ml": 125,
    "costo": 1199,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h6c/h6f/11021984890910.jpg",
@@ -7633,7 +7232,7 @@
    "nombre": "Ralph Lauren Polo Blue 125ml",
    "ml": 125,
    "costo": 1199,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h88/h60/10754710175774.jpg",
@@ -7643,22 +7242,6 @@
    "antes": 2990,
    "liverpool": "POLO RALPH LAUREN Eau de parfum Blue para hombre",
    "ref_fecha": "2026-11-10"
-  },
-  {
-   "codigo": "693758",
-   "nombre": "Ralph Lauren Polo Deep Blue 200 ml",
-   "ml": 200,
-   "costo": 0,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/h50/h70/346414701608990.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Ralph-Lauren-Polo-Deep-Blue-200-ml/p/693758",
-   "desc": "• Notas de Salida: Mango Verde, Toronja (Pomelo) y Bergamota. • Notas de Corazón: Ciprés, Esclarea y Geranio. • Notas de Fondo: Notas Marinas, Ambroxan, Resina de Abeto, Almizcle y Pachulí.",
-   "tipo": "EDP",
-   "antes": 3350,
-   "liverpool": "POLO RALPH LAUREN Perfume Deep Blue para hombre",
-   "ref_fecha": "2026-11-19"
   },
   {
    "codigo": "643830",
@@ -7778,7 +7361,7 @@
    "nombre": "Sabrina Carpenter Cherry Baby 75ml",
    "ml": 75,
    "costo": 529,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h37/hf7/484393857220638.jpg",
@@ -7862,7 +7445,7 @@
    "nombre": "Salvatore Ferragamo Free Time 100 ml",
    "ml": 100,
    "costo": 649,
-   "existencia": 0,
+   "existencia": 1,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h16/hf0/155946381443102.jpg",
@@ -7871,24 +7454,11 @@
    "tipo": "EDT"
   },
   {
-   "codigo": "679666",
-   "nombre": "Salvatore Ferragamo Incanto Shine 100 ml",
-   "ml": 100,
-   "costo": 399,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hb3/h79/155946379804702.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Salvatore-Ferragamo-Incanto-Shine-100-ml/p/679666",
-   "desc": "Incanto Shine de Salvatore Ferragamo es una fragancia de la familia olfativa Floral Frutal para Mujeres. Disfruta de sus notas: Salida: piña, maracuyá y bergamota Corazón: fresia, durazno y peonía rosa Fondo: ámbar, almizcle y cedro.",
-   "tipo": "EDT"
-  },
-  {
    "codigo": "697015",
    "nombre": "Salvatore Ferragamo Pour Homme 100 ml",
    "ml": 100,
    "costo": 449,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h95/h9f/386579732529182.jpg",
@@ -8115,8 +7685,8 @@
    "codigo": "528906",
    "nombre": "Tous 100 ml",
    "ml": 100,
-   "costo": 0,
-   "existencia": 0,
+   "costo": 649,
+   "existencia": 1,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h0e/h03/10755368943646.jpg",
@@ -8236,22 +7806,6 @@
    "antes": 4100,
    "liverpool": "VALENTINO Eau de parfum Donna Born In Roma para mujer",
    "ref_fecha": "2026-11-10"
-  },
-  {
-   "codigo": "701456",
-   "nombre": "Valentino Donna Born In Roma Coral Fantasy 100 ml",
-   "ml": 100,
-   "costo": 0,
-   "existencia": 0,
-   "dama": 1,
-   "caballero": 0,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hf4/h67/420616746795038.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Dama/Valentino-Donna-Born-In-Roma-Coral-Fantasy-100-ml/p/701456",
-   "desc": "Las notas de salida son kiwi y naranja brasileña; las notas de corazón son jazmín de la India, almizcle ambreta y rosa; las notas de fondo son almizcle blanco y cedro de Texas.",
-   "tipo": "",
-   "antes": 4100,
-   "liverpool": "VALENTINO Eau de parfum Donna Born In Roma Coral Fantasy para mujer",
-   "ref_fecha": "2026-11-17"
   },
   {
    "codigo": "701457",
@@ -8615,7 +8169,7 @@
    "nombre": "Viktor & Rolf Flowerbomb Extreme 100 ml",
    "ml": 100,
    "costo": 2999,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 1,
    "caballero": 0,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/hed/h40/386579724599326.jpg",
@@ -8660,7 +8214,7 @@
    "nombre": "Viktor & Rolf Spicebomb 90ml",
    "ml": 90,
    "costo": 1849,
-   "existencia": 0,
+   "existencia": 1,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/h29/hd4/30938867105822.jpg",
@@ -8702,7 +8256,7 @@
    "nombre": "Viktor & Rolf Spicebomb Night Vision 90 ml",
    "ml": 90,
    "costo": 1999,
-   "existencia": 1,
+   "existencia": 0,
    "dama": 0,
    "caballero": 1,
    "foto": "https://www.costco.com.mx/medias/sys_master/products/hf9/h3a/223982830485534.jpg",
@@ -8815,32 +8369,6 @@
    "tipo": "EDP"
   },
   {
-   "codigo": "685029",
-   "nombre": "Yves Saint Laurent Y Intense 100 ml",
-   "ml": 100,
-   "costo": 2399,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/hbe/hbc/223982832877598.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Yves-Saint-Laurent-Y-Intense-100-ml/p/685029",
-   "desc": "Las Notas de Salida son jengibre, bayas de enebro y bergamota; las Notas de Corazón son salvia, geranio y lavanda; las Notas de Fondo son vetiver, pachulí y cedro.",
-   "tipo": "EDT"
-  },
-  {
-   "codigo": "695843",
-   "nombre": "Yves Saint Laurent YSL L'Elixir Parfum 60 ml",
-   "ml": 60,
-   "costo": 0,
-   "existencia": 0,
-   "dama": 0,
-   "caballero": 1,
-   "foto": "https://www.costco.com.mx/medias/sys_master/products/he7/hb8/367525879611422.jpg",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Yves-Saint-Laurent-YSL-LElixir-Parfum-60-ml/p/695843",
-   "desc": "La Nota de Salida es lavanda; la Nota de Corazón es geranio; las Notas de Fondo son Incienso y madera de oud.",
-   "tipo": ""
-  },
-  {
    "codigo": "682985",
    "nombre": "Yves Saint Laurent YSL Libre 90 ml",
    "ml": 90,
@@ -8880,5 +8408,5 @@
    "tipo": ""
   }
  ],
- "actualizado": "2026-11-20T15:00:28.508Z"
+ "actualizado": "2026-11-23T00:48:03.081Z"
 }

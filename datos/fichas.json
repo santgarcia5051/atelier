@@ -32109,5 +32109,169 @@
   "ocasion": "Noche · Citas",
   "forma": "alto",
   "liquido": "#9E4A2A"
+ },
+ "701485": {
+  "id": "matiere-premiere-vanilla-powder-edp-unisex",
+  "auto": true,
+  "destacadas": [
+   "coco",
+   "vainilla",
+   "maderas"
+  ],
+  "marca": "Matière Première",
+  "nombre": "Vanilla Powder",
+  "conc": "EDP",
+  "seccion": "Unisex",
+  "familia": "Almizclado avainillado",
+  "lema": "Suavidad que se queda.",
+  "venta": "Vanilla Powder de Matière Première es una fragancia almizclada avainillada unisex. El coco en polvo y el heliotropo abren con suavidad; la vainilla de Madagascar forma su corazón, y el absoluto de vainilla, el almizcle blanco, el palo santo y las lactonas dejan una estela cremosa y memorable. Un perfume para cualquier ocasión.",
+  "salida": [
+   "Coco en polvo",
+   "Heliotropo"
+  ],
+  "corazon": [
+   "Vainilla de Madagascar"
+  ],
+  "fondo": [
+   "Absoluto de vainilla",
+   "Almizcle blanco",
+   "Almizcle",
+   "Palo santo",
+   "Lactonas"
+  ],
+  "acordes": [
+   [
+    "Almizclado",
+    90
+   ],
+   [
+    "Avainillado",
+    87
+   ],
+   [
+    "Amaderado",
+    70
+   ],
+   [
+    "Afrutado",
+    63
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "cuadrado",
+  "liquido": "#E8E0D6"
+ },
+ "693774": {
+  "id": "giorgio-armani-acqua-di-gio-edp-hombre",
+  "destacadas": [
+   "mar",
+   "bergamota",
+   "pachuli"
+  ],
+  "marca": "Giorgio Armani",
+  "nombre": "Acqua di Giò Eau de Parfum",
+  "conc": "EDP",
+  "seccion": "Hombre",
+  "familia": "Aromático acuático",
+  "lema": "El mar, con más profundidad.",
+  "venta": "Acqua di Giò Eau de Parfum de Giorgio Armani es una fragancia aromática acuática para hombre. Abre con notas marinas, bergamota y jengibre; en el corazón aparecen geranio bourbon, romero y salvia esclarea, y un fondo de maderas, pachulí e incienso le da más intensidad y duración que la versión clásica. Ideal para el día y para la oficina.",
+  "salida": [
+   "Notas marinas",
+   "Bergamota",
+   "Jengibre"
+  ],
+  "corazon": [
+   "Geranio bourbon",
+   "Romero",
+   "Salvia esclarea"
+  ],
+  "fondo": [
+   "Maderas",
+   "Pachulí",
+   "Incienso"
+  ],
+  "acordes": [
+   [
+    "Acuático",
+    90
+   ],
+   [
+    "Aromático",
+    85
+   ],
+   [
+    "Cítrico",
+    72
+   ],
+   [
+    "Amaderado",
+    68
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Primavera · Verano",
+  "ocasion": "Día · Oficina",
+  "forma": "cuadrado",
+  "liquido": "#BFD3DA",
+  "fuente_notas": "web"
+ },
+ "706856": {
+  "id": "ex-nihilo-my-sweetest-morphine-edp-unisex",
+  "destacadas": [
+   "bergamota",
+   "mimosa",
+   "rosa"
+  ],
+  "marca": "Ex Nihilo",
+  "nombre": "My Sweetest Morphine",
+  "conc": "EDP",
+  "seccion": "Unisex",
+  "familia": "Almizclado floral",
+  "lema": "Ligereza que envuelve.",
+  "venta": "My Sweetest Morphine de Ex Nihilo es una fragancia almizclada floral unisex, lanzada en 2023 como reinterpretación de Sweet Morphine. Abre con lila, notas ozónicas y bergamota; en el corazón aparecen mimosa, rosa y notas solares, y un fondo de almizcle, vetiver y pachulí la deja limpia y aérea sobre la piel. Versátil para el día y la noche.",
+  "salida": [
+   "Lila",
+   "Notas ozónicas",
+   "Bergamota"
+  ],
+  "corazon": [
+   "Mimosa",
+   "Rosa",
+   "Notas solares"
+  ],
+  "fondo": [
+   "Almizcle",
+   "Vetiver",
+   "Pachulí"
+  ],
+  "acordes": [
+   [
+    "Almizclado",
+    88
+   ],
+   [
+    "Floral",
+    82
+   ],
+   [
+    "Amaderado",
+    74
+   ],
+   [
+    "Fresco",
+    62
+   ]
+  ],
+  "duracion": "6–8 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "cuadrado",
+  "liquido": "#E8E0D6",
+  "fuente_notas": "web"
  }
 }
