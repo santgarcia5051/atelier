@@ -32273,5 +32273,116 @@
   "forma": "cuadrado",
   "liquido": "#E8E0D6",
   "fuente_notas": "web"
+ },
+ "643834": {
+  "id": "hugo-boss-boss-femme-edp-mujer",
+  "destacadas": [
+   "fresia",
+   "azucena",
+   "ambar"
+  ],
+  "marca": "Hugo Boss",
+  "nombre": "Boss Femme",
+  "conc": "EDP",
+  "seccion": "Mujer",
+  "familia": "Floral frutal",
+  "lema": "Romántica y luminosa.",
+  "venta": "Boss Femme de Hugo Boss es una fragancia floral frutal para ella, lanzada en 2006. Abre con mandarina, grosella negra y fresia; en el corazón se unen estefanotis, azucena y rosa búlgara, y un fondo de chabacano, ámbar y almizcle la deja suave y cálida sobre la piel. Elegante para el día y la noche.",
+  "salida": [
+   "Mandarina",
+   "Grosella negra",
+   "Fresia"
+  ],
+  "corazon": [
+   "Estefanotis",
+   "Azucena",
+   "Rosa búlgara"
+  ],
+  "fondo": [
+   "Chabacano",
+   "Ámbar",
+   "Almizcle"
+  ],
+  "acordes": [
+   [
+    "Floral",
+    90
+   ],
+   [
+    "Frutal",
+    78
+   ],
+   [
+    "Almizclado",
+    66
+   ],
+   [
+    "Ambarado",
+    60
+   ]
+  ],
+  "duracion": "6–8 h",
+  "proyeccion": 3,
+  "temporada": "Primavera · Verano",
+  "ocasion": "Día · Noche",
+  "forma": "alto",
+  "liquido": "#F1D3B3",
+  "fuente_notas": "web"
+ },
+ "520122": {
+  "id": "jimmy-choo-man-edt-hombre",
+  "destacadas": [
+   "lavanda",
+   "pina",
+   "cuero"
+  ],
+  "marca": "Jimmy Choo",
+  "nombre": "Man",
+  "conc": "EDT",
+  "seccion": "Hombre",
+  "familia": "Aromático frutal",
+  "lema": "Fresco con carácter.",
+  "venta": "Man de Jimmy Choo es una fragancia aromática frutal para él, lanzada en 2014. Abre con lavanda, melón, mandarina y pimienta rosa; en el corazón aparecen hojas de piña, geranio y pachulí, y un fondo de gamuza, pachulí y ámbar le da una estela suave y moderna. Versátil para el día y la oficina.",
+  "salida": [
+   "Lavanda",
+   "Melón",
+   "Mandarina",
+   "Pimienta rosa"
+  ],
+  "corazon": [
+   "Hojas de piña",
+   "Geranio",
+   "Pachulí"
+  ],
+  "fondo": [
+   "Gamuza",
+   "Pachulí",
+   "Ámbar"
+  ],
+  "acordes": [
+   [
+    "Aromático",
+    90
+   ],
+   [
+    "Frutal",
+    80
+   ],
+   [
+    "Amaderado",
+    70
+   ],
+   [
+    "Fresco",
+    64
+   ]
+  ],
+  "duracion": "6–8 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Oficina",
+  "forma": "alto",
+  "liquido": "#B9C7D6",
+  "fuente_notas": "web"
  }
 }
