@@ -32384,5 +32384,234 @@
   "forma": "alto",
   "liquido": "#B9C7D6",
   "fuente_notas": "web"
+ },
+ "682359": {
+  "id": "yves-saint-laurent-black-opium-edp-mujer",
+  "auto": true,
+  "destacadas": [
+   "pera",
+   "jazmin",
+   "vainilla"
+  ],
+  "marca": "Yves Saint Laurent",
+  "nombre": "Black Opium",
+  "conc": "EDP",
+  "seccion": "Mujer",
+  "familia": "Gourmand floral",
+  "lema": "Golosa y envolvente.",
+  "venta": "Black Opium de Yves Saint Laurent es una fragancia gourmand floral para ella. Abre con pera, pimienta rosa y flor de azahar del naranjo; en el corazón aparecen café, jazmín, almendra amarga y regaliz, y un fondo de vainilla, pachulí, madera de cachemira y cedro le da carácter y duración. Ideal para la noche y las citas.",
+  "salida": [
+   "Pera",
+   "Pimienta rosa",
+   "Flor de azahar del naranjo"
+  ],
+  "corazon": [
+   "Café",
+   "Jazmín",
+   "Almendra amarga",
+   "Regaliz"
+  ],
+  "fondo": [
+   "Vainilla",
+   "Pachulí",
+   "Madera de cachemira",
+   "Cedro"
+  ],
+  "acordes": [
+   [
+    "Gourmand",
+    90
+   ],
+   [
+    "Floral",
+    84
+   ],
+   [
+    "Amaderado",
+    81
+   ],
+   [
+    "Avainillado",
+    65
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 4,
+  "temporada": "Otoño · Invierno",
+  "ocasion": "Noche · Citas",
+  "forma": "alto",
+  "liquido": "#A0673A"
+ },
+ "696981": {
+  "id": "yves-saint-laurent-myslf-le-parfum-parfum-hombre",
+  "auto": true,
+  "destacadas": [
+   "pimienta",
+   "azahar",
+   "vainilla"
+  ],
+  "marca": "Yves Saint Laurent",
+  "nombre": "Myslf Le Parfum",
+  "conc": "Parfum",
+  "seccion": "Hombre",
+  "familia": "Avainillado ambarado",
+  "lema": "Suavidad adictiva.",
+  "venta": "Myslf Le Parfum de Yves Saint Laurent es una fragancia ambarada y avainillada para él. Abre con pimienta negra; en el corazón aparece la flor de azahar del naranjo, y un fondo de vainilla Bourbon, ámbar, notas amaderadas y pachulí le da carácter y duración. Ideal para la noche y las citas.",
+  "salida": [
+   "Pimienta negra"
+  ],
+  "corazon": [
+   "Flor de azahar del naranjo"
+  ],
+  "fondo": [
+   "Vainilla Bourbon",
+   "Ámbar",
+   "Notas amaderadas",
+   "Pachulí"
+  ],
+  "acordes": [
+   [
+    "Avainillado",
+    90
+   ],
+   [
+    "Ambarado",
+    90
+   ],
+   [
+    "Amaderado",
+    90
+   ],
+   [
+    "Floral",
+    85
+   ]
+  ],
+  "duracion": "9–11 h",
+  "proyeccion": 4,
+  "temporada": "Otoño · Invierno",
+  "ocasion": "Noche · Citas",
+  "forma": "facetado",
+  "liquido": "#D9A35E"
+ },
+ "701371": {
+  "id": "amouage-reflection-45-parfum-hombre",
+  "destacadas": [
+   "cardamomo",
+   "neroli",
+   "sandalo"
+  ],
+  "marca": "Amouage",
+  "nombre": "Reflection 45",
+  "conc": "Parfum",
+  "seccion": "Hombre",
+  "familia": "Amaderado floral almizclado",
+  "lema": "Elegancia luminosa de nicho.",
+  "venta": "Reflection 45 de Amouage es el extracto de la línea Reflection, una fragancia amaderada floral para él. Abre con pimienta rosa, salvia, lavanda, cardamomo y bayas de enebro; en el corazón aparecen neroli, iris, jazmín y haba tonka, y un fondo de vetiver, pachulí, sándalo, cedro, mirra e incienso le da profundidad y una duración sobresaliente. Ideal para la oficina, eventos y la noche.",
+  "salida": [
+   "Pimienta rosa",
+   "Salvia",
+   "Lavanda",
+   "Cardamomo",
+   "Bayas de enebro",
+   "Benjuí"
+  ],
+  "corazon": [
+   "Neroli",
+   "Iris",
+   "Jazmín",
+   "Angélica",
+   "Haba tonka",
+   "Vainilla"
+  ],
+  "fondo": [
+   "Vetiver",
+   "Pachulí",
+   "Sándalo",
+   "Cedro",
+   "Mirra",
+   "Incienso",
+   "Opopónaco"
+  ],
+  "acordes": [
+   [
+    "Amaderado",
+    90
+   ],
+   [
+    "Floral",
+    80
+   ],
+   [
+    "Aromático",
+    70
+   ],
+   [
+    "Almizclado",
+    60
+   ]
+  ],
+  "duracion": "10–12 h",
+  "proyeccion": 4,
+  "temporada": "Todo el año",
+  "ocasion": "Oficina · Noche",
+  "forma": "facetado",
+  "liquido": "#C9B48A"
+ },
+ "704887": {
+  "id": "pantheon-roma-dolce-passione-parfum-unisex",
+  "destacadas": [
+   "miel",
+   "cacao",
+   "vainilla"
+  ],
+  "marca": "Pantheon Roma",
+  "nombre": "Dolce Passione",
+  "conc": "Parfum",
+  "seccion": "Unisex",
+  "familia": "Gourmand",
+  "lema": "Dulzura intensa y golosa.",
+  "venta": "Dolce Passione de Pantheon Roma es un extracto de perfume gourmand para cualquier persona. Abre con chocolate y miel; en el corazón aparecen cacao, ciruela, fresa, cereza y vainilla, y un fondo de almizcle blanco, trufa, haba tonka y vainilla le da calidez y gran duración. Ideal para la noche y los meses fríos.",
+  "salida": [
+   "Chocolate",
+   "Miel"
+  ],
+  "corazon": [
+   "Cacao",
+   "Ciruela",
+   "Fresa",
+   "Cereza",
+   "Vainilla"
+  ],
+  "fondo": [
+   "Almizcle blanco",
+   "Trufa",
+   "Haba tonka",
+   "Vainilla"
+  ],
+  "acordes": [
+   [
+    "Gourmand",
+    95
+   ],
+   [
+    "Avainillado",
+    85
+   ],
+   [
+    "Afrutado",
+    70
+   ],
+   [
+    "Almizclado",
+    50
+   ]
+  ],
+  "duracion": "10–12 h",
+  "proyeccion": 4,
+  "temporada": "Otoño · Invierno",
+  "ocasion": "Noche · Citas",
+  "forma": "redondo",
+  "liquido": "#7A3E2A"
  }
 }
