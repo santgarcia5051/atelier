@@ -32613,5 +32613,119 @@
   "ocasion": "Noche · Citas",
   "forma": "redondo",
   "liquido": "#7A3E2A"
+ },
+ "696991": {
+  "id": "kenzo-homme-intense-edt-hombre",
+  "auto": true,
+  "destacadas": [
+   "mar",
+   "vetiver",
+   "sandalo"
+  ],
+  "marca": "Kenzo",
+  "nombre": "Homme Intense",
+  "conc": "EDT",
+  "seccion": "Hombre",
+  "familia": "Amaderado cálido especiado",
+  "lema": "Sobriedad sofisticada.",
+  "venta": "Homme Intense de Kenzo es una fragancia amaderada y especiada para él. Notas marinas, calypsone, pimienta rosa y especias abren con personalidad; higo, hoja de higuera y vetiver forman su corazón, y sándalo, akigalawood y pachulí dejan una estela memorable. Para dejar huella en la noche.",
+  "salida": [
+   "Notas marinas",
+   "Calypsone",
+   "Pimienta rosa",
+   "Especias"
+  ],
+  "corazon": [
+   "Higo",
+   "Hoja de higuera",
+   "Vetiver"
+  ],
+  "fondo": [
+   "Sándalo",
+   "Akigalawood",
+   "Pachulí"
+  ],
+  "acordes": [
+   [
+    "Amaderado",
+    90
+   ],
+   [
+    "Cálido especiado",
+    79
+   ],
+   [
+    "Afrutado",
+    69
+   ],
+   [
+    "Fresco",
+    64
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 4,
+  "temporada": "Otoño · Invierno",
+  "ocasion": "Noche · Citas",
+  "forma": "redondo",
+  "liquido": "#8A6A48"
+ },
+ "682981": {
+  "id": "rasasi-hawas-edp-hombre",
+  "auto": true,
+  "destacadas": [
+   "manzana",
+   "azahar",
+   "ambar"
+  ],
+  "marca": "Rasasi",
+  "nombre": "Hawas",
+  "conc": "EDP",
+  "seccion": "Hombre",
+  "familia": "Aromático acuático",
+  "lema": "Frescura con carácter.",
+  "venta": "Hawas de Rasasi es una fragancia aromática acuática para él. Abre con manzana jugosa, bergamota, canela y limón; en el corazón aparecen notas acuáticas, ciruela, flor de azahar y cardamomo, y un fondo de ámbar gris, almizcle, madera flotante y pachulí le da carácter y duración. Ideal para el día y la oficina.",
+  "salida": [
+   "Manzana",
+   "Bergamota",
+   "Canela",
+   "Limón"
+  ],
+  "corazon": [
+   "Notas acuáticas",
+   "Ciruela",
+   "Flor de azahar",
+   "Cardamomo"
+  ],
+  "fondo": [
+   "Ámbar gris",
+   "Almizcle",
+   "Madera flotante",
+   "Pachulí"
+  ],
+  "acordes": [
+   [
+    "Fresco",
+    90
+   ],
+   [
+    "Afrutado",
+    74
+   ],
+   [
+    "Cálido especiado",
+    74
+   ],
+   [
+    "Ambarado",
+    66
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Primavera · Verano",
+  "ocasion": "Día · Oficina",
+  "forma": "cuadrado",
+  "liquido": "#8EC3D6"
  }
 }
