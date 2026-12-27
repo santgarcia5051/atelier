@@ -32727,5 +32727,567 @@
   "ocasion": "Día · Oficina",
   "forma": "cuadrado",
   "liquido": "#8EC3D6"
+ },
+ "706274": {
+  "id": "dolce-gabbana-k-parfum-hombre",
+  "auto": true,
+  "destacadas": [
+   "caramelo",
+   "lavanda",
+   "sandalo"
+  ],
+  "marca": "Dolce & Gabbana",
+  "nombre": "K",
+  "conc": "Parfum",
+  "seccion": "Hombre",
+  "familia": "Amaderado gourmand",
+  "lema": "Sobriedad sofisticada.",
+  "venta": "K de Dolce & Gabbana es una fragancia amaderado gourmand para él. Las notas de higo y caramelo abren con personalidad; regaliz forman su corazón, y sándalo y notas amaderadas dejan una estela memorable. Para dejar huella en la noche.",
+  "salida": [
+   "Higo",
+   "Caramelo"
+  ],
+  "corazon": [
+   "Regaliz"
+  ],
+  "fondo": [
+   "Sándalo",
+   "Notas amaderadas"
+  ],
+  "acordes": [
+   [
+    "Amaderado",
+    90
+   ],
+   [
+    "Gourmand",
+    81
+   ],
+   [
+    "Afrutado",
+    63
+   ]
+  ],
+  "duracion": "9–11 h",
+  "proyeccion": 4,
+  "temporada": "Otoño · Invierno",
+  "ocasion": "Noche · Citas",
+  "forma": "redondo",
+  "liquido": "#8A6A48"
+ },
+ "701486": {
+  "id": "parfums-de-marly-delina-exclusif-parfum-mujer",
+  "auto": true,
+  "destacadas": [
+   "lichi",
+   "rosa",
+   "vainilla"
+  ],
+  "marca": "Parfums de Marly",
+  "nombre": "Delina Exclusif",
+  "conc": "Parfum",
+  "seccion": "Mujer",
+  "familia": "Amaderado ambarado",
+  "lema": "Sobriedad sofisticada.",
+  "venta": "Delina Exclusif de Parfums de Marly es una fragancia amaderado ambarado para ella. Abre con lichi, pera, bergamota, toronja y pimienta rosa; en el corazón aparecen rosa turca, madera de oud y incienso, y un fondo de vainilla, ámbar, notas amaderadas, almizcle y vetiver le da carácter y duración. Ideal para la noche y las citas.",
+  "salida": [
+   "Lichi",
+   "Pera",
+   "Bergamota",
+   "Toronja",
+   "Pimienta rosa"
+  ],
+  "corazon": [
+   "Rosa turca",
+   "Madera de oud",
+   "Incienso"
+  ],
+  "fondo": [
+   "Vainilla",
+   "Ámbar",
+   "Notas amaderadas",
+   "Almizcle",
+   "Vetiver"
+  ],
+  "acordes": [
+   [
+    "Amaderado",
+    90
+   ],
+   [
+    "Ambarado",
+    76
+   ],
+   [
+    "Floral",
+    71
+   ],
+   [
+    "Afrutado",
+    69
+   ]
+  ],
+  "duracion": "9–11 h",
+  "proyeccion": 4,
+  "temporada": "Otoño · Invierno",
+  "ocasion": "Noche · Citas",
+  "forma": "redondo",
+  "liquido": "#8A6A48"
+ },
+ "701487": {
+  "id": "parfums-de-marly-delina-la-rosee-edp-mujer",
+  "auto": true,
+  "destacadas": [
+   "lichi",
+   "rosa",
+   "vetiver"
+  ],
+  "marca": "Parfums de Marly",
+  "nombre": "Delina La Rosee",
+  "conc": "EDP",
+  "seccion": "Mujer",
+  "familia": "Floral amaderado",
+  "lema": "Un ramo elegante.",
+  "venta": "Delina La Rosee de Parfums de Marly es una fragancia floral amaderado para ella. Abre con lichi, pera, bergamota y pimienta rosa; en el corazón aparecen rosa turca, peonía, notas acuosas y notas florales, y un fondo de almizcle blanco, notas amaderadas y vetiver de Haití le da carácter y duración. Versátil para el día y la noche.",
+  "salida": [
+   "Lichi",
+   "Pera",
+   "Bergamota",
+   "Pimienta rosa"
+  ],
+  "corazon": [
+   "Rosa turca",
+   "Peonía",
+   "Notas acuosas",
+   "Notas florales"
+  ],
+  "fondo": [
+   "Almizcle blanco",
+   "Notas amaderadas",
+   "Vetiver de Haití"
+  ],
+  "acordes": [
+   [
+    "Floral",
+    90
+   ],
+   [
+    "Amaderado",
+    74
+   ],
+   [
+    "Afrutado",
+    66
+   ],
+   [
+    "Almizclado",
+    62
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "cuadrado",
+  "liquido": "#E9A9BC"
+ },
+ "701488": {
+  "id": "parfums-de-marly-layton-edp-hombre",
+  "auto": true,
+  "destacadas": [
+   "manzana",
+   "violeta",
+   "vainilla"
+  ],
+  "marca": "Parfums de Marly",
+  "nombre": "Layton",
+  "conc": "EDP",
+  "seccion": "Hombre",
+  "familia": "Floral cálido especiado",
+  "lema": "Carácter magnético.",
+  "venta": "Layton de Parfums de Marly es una fragancia floral cálido especiado para él. Las notas de manzana, lavanda, bergamota y mandarina abren con personalidad; geranio, violeta y jazmín forman su corazón, y vainilla, cardamomo, sándalo, pimienta y madera de gaiac dejan una estela memorable. Un perfume para cualquier ocasión.",
+  "salida": [
+   "Manzana",
+   "Lavanda",
+   "Bergamota",
+   "Mandarina"
+  ],
+  "corazon": [
+   "Geranio",
+   "Violeta",
+   "Jazmín"
+  ],
+  "fondo": [
+   "Vainilla",
+   "Cardamomo",
+   "Sándalo",
+   "Pimienta",
+   "Madera de gaiac"
+  ],
+  "acordes": [
+   [
+    "Floral",
+    90
+   ],
+   [
+    "Cálido especiado",
+    81
+   ],
+   [
+    "Amaderado",
+    81
+   ],
+   [
+    "Cítrico",
+    71
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "alto",
+  "liquido": "#E9A9BC"
+ },
+ "702516": {
+  "id": "parfums-de-marly-percival-edp-hombre",
+  "auto": true,
+  "destacadas": [
+   "lavanda",
+   "violeta",
+   "ambar"
+  ],
+  "marca": "Parfums de Marly",
+  "nombre": "Percival",
+  "conc": "EDP",
+  "seccion": "Hombre",
+  "familia": "Floral aromático",
+  "lema": "Flores con carácter.",
+  "venta": "Percival de Parfums de Marly es una fragancia floral aromático para él. Las notas de lavanda, mandarina, bergamota y geranio abren con personalidad; hediona, violeta, jazmín, cilantro y canela forman su corazón, y ambroxan, amberwood, almizcle, abeto balsámico y clearwood dejan una estela memorable. Un perfume para cualquier ocasión.",
+  "salida": [
+   "Lavanda",
+   "Mandarina",
+   "Bergamota",
+   "Geranio"
+  ],
+  "corazon": [
+   "Hediona",
+   "Violeta",
+   "Jazmín",
+   "Cilantro",
+   "Canela"
+  ],
+  "fondo": [
+   "Ambroxan",
+   "Amberwood",
+   "Almizcle",
+   "Abeto balsámico",
+   "Clearwood"
+  ],
+  "acordes": [
+   [
+    "Floral",
+    90
+   ],
+   [
+    "Aromático",
+    76
+   ],
+   [
+    "Cítrico",
+    72
+   ],
+   [
+    "Ambarado",
+    67
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "redondo",
+  "liquido": "#E9A9BC"
+ },
+ "697035": {
+  "id": "perry-ellis-360-red-edp-mujer",
+  "auto": true,
+  "destacadas": [
+   "mandarina",
+   "mimosa",
+   "ambar"
+  ],
+  "marca": "Perry Ellis",
+  "nombre": "360° Red",
+  "conc": "EDP",
+  "seccion": "Mujer",
+  "familia": "Floral ambarado",
+  "lema": "Delicadeza que se recuerda.",
+  "venta": "360° Red de Perry Ellis es una fragancia floral ambarado para ella. Su salida de ciclamen, ciruela y hojas de naranja da paso a un corazón de mimosa, flor de azahar del naranjo, jazmín y orquídea, que descansa sobre un fondo de ámbar y almizcle. Funciona tanto de día como de noche.",
+  "salida": [
+   "Ciclamen",
+   "Ciruela",
+   "Hojas de naranja"
+  ],
+  "corazon": [
+   "Mimosa",
+   "Flor de azahar del naranjo",
+   "Jazmín",
+   "Orquídea"
+  ],
+  "fondo": [
+   "Ámbar",
+   "Almizcle"
+  ],
+  "acordes": [
+   [
+    "Floral",
+    90
+   ],
+   [
+    "Ambarado",
+    62
+   ],
+   [
+    "Almizclado",
+    62
+   ],
+   [
+    "Afrutado",
+    58
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "facetado",
+  "liquido": "#E9A9BC"
+ },
+ "695829": {
+  "id": "tommy-hilfiger-tommy-edt-hombre",
+  "auto": true,
+  "destacadas": [
+   "menta",
+   "rosa",
+   "ambar"
+  ],
+  "marca": "Tommy Hilfiger",
+  "nombre": "Tommy",
+  "conc": "EDT",
+  "seccion": "Hombre",
+  "familia": "Aromático afrutado",
+  "lema": "Frescura clásica.",
+  "venta": "Tommy de Tommy Hilfiger es una fragancia aromático afrutado para él. Abre con menta, lavanda, toronja y bergamota; en el corazón aparecen arándano, rosa y manzana Granny Smith, y un fondo de ámbar, cactus y flor del algodonero le da carácter y duración. Versátil para el día y la noche.",
+  "salida": [
+   "Menta",
+   "Lavanda",
+   "Toronja",
+   "Bergamota"
+  ],
+  "corazon": [
+   "Arándano",
+   "Rosa",
+   "Manzana Granny Smith"
+  ],
+  "fondo": [
+   "Ámbar",
+   "Cactus",
+   "Flor del algodonero"
+  ],
+  "acordes": [
+   [
+    "Floral",
+    90
+   ],
+   [
+    "Afrutado",
+    87
+   ],
+   [
+    "Aromático",
+    79
+   ],
+   [
+    "Cítrico",
+    79
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "redondo",
+  "liquido": "#E9A9BC"
+ },
+ "695830": {
+  "id": "tommy-hilfiger-tommy-girl-edt-mujer",
+  "auto": true,
+  "destacadas": [
+   "grosella",
+   "azucena",
+   "cuero"
+  ],
+  "marca": "Tommy Hilfiger",
+  "nombre": "Tommy Girl",
+  "conc": "EDT",
+  "seccion": "Mujer",
+  "familia": "Floral amaderado",
+  "lema": "Delicadeza que se recuerda.",
+  "venta": "Tommy Girl de Tommy Hilfiger es una fragancia floral amaderado para ella. Abre con grosellas negras, camelia, mandarina y manzano en flor; en el corazón aparecen madreselva, azucena, violeta, menta y toronja, y un fondo de magnolia, cuero, sándalo, jazmín y cedro le da carácter y duración. Versátil para el día y la noche.",
+  "salida": [
+   "Grosellas negras",
+   "Camelia",
+   "Mandarina",
+   "Manzano en flor"
+  ],
+  "corazon": [
+   "Madreselva",
+   "Azucena",
+   "Violeta",
+   "Menta",
+   "Toronja"
+  ],
+  "fondo": [
+   "Magnolia",
+   "Cuero",
+   "Sándalo",
+   "Jazmín",
+   "Cedro"
+  ],
+  "acordes": [
+   [
+    "Floral",
+    90
+   ],
+   [
+    "Amaderado",
+    66
+   ],
+   [
+    "Cítrico",
+    62
+   ],
+   [
+    "Cuero",
+    58
+   ]
+  ],
+  "duracion": "7–9 h",
+  "proyeccion": 3,
+  "temporada": "Todo el año",
+  "ocasion": "Día · Noche",
+  "forma": "facetado",
+  "liquido": "#E9A9BC"
+ },
+ "656346": {
+  "id": "tous-kids-girl-edt-mujer",
+  "auto": true,
+  "destacadas": [
+   "limon",
+   "azahar",
+   "frambuesa"
+  ],
+  "marca": "Tous",
+  "nombre": "Kids Girl",
+  "conc": "EDT",
+  "seccion": "Mujer",
+  "familia": "Cítrico afrutado",
+  "lema": "Brillo fresco y limpio.",
+  "venta": "Kids Girl de Tous es una fragancia cítrico afrutado para ella. Abre con limón, quequito y mandarina; en el corazón aparecen flor de azahar del naranjo, chabacano y margarita, y un fondo de frambuesa, almizcle y vainilla le da carácter y duración. Ideal para el día y la oficina.",
+  "salida": [
+   "Limón",
+   "Quequito",
+   "Mandarina"
+  ],
+  "corazon": [
+   "Flor de azahar del naranjo",
+   "Chabacano",
+   "Margarita"
+  ],
+  "fondo": [
+   "Frambuesa",
+   "Almizcle",
+   "Vainilla"
+  ],
+  "acordes": [
+   [
+    "Cítrico",
+    90
+   ],
+   [
+    "Afrutado",
+    80
+   ],
+   [
+    "Almizclado",
+    80
+   ],
+   [
+    "Avainillado",
+    80
+   ]
+  ],
+  "duracion": "5–7 h",
+  "proyeccion": 3,
+  "temporada": "Primavera · Verano",
+  "ocasion": "Día · Oficina",
+  "forma": "facetado",
+  "liquido": "#E8C25A"
+ },
+ "702525": {
+  "id": "viktor-rolf-spicebomb-extreme-edp-hombre",
+  "destacadas": [
+   "pimienta",
+   "canela",
+   "tabaco"
+  ],
+  "marca": "Viktor & Rolf",
+  "nombre": "Spicebomb Extreme",
+  "conc": "EDP",
+  "seccion": "Hombre",
+  "familia": "Ámbar especiado",
+  "lema": "Especias en su máxima intensidad.",
+  "venta": "Spicebomb Extreme de Viktor & Rolf es una fragancia ámbar especiada para él. Abre con toronja, pimienta de Jamaica y pimienta negra; en el corazón aparecen comino, canela y azafrán, y un fondo de tabaco, vainilla y bourbon le da carácter y una estela intensa. Ideal para la noche y los meses fríos.",
+  "salida": [
+   "Toronja",
+   "Pimienta de Jamaica",
+   "Pimienta negra"
+  ],
+  "corazon": [
+   "Comino",
+   "Canela",
+   "Azafrán"
+  ],
+  "fondo": [
+   "Tabaco",
+   "Vainilla",
+   "Bourbon",
+   "Ládano"
+  ],
+  "acordes": [
+   [
+    "Cálido especiado",
+    95
+   ],
+   [
+    "Tabaco",
+    80
+   ],
+   [
+    "Avainillado",
+    75
+   ],
+   [
+    "Ambarado",
+    65
+   ]
+  ],
+  "duracion": "8–10 h",
+  "proyeccion": 4,
+  "temporada": "Otoño · Invierno",
+  "ocasion": "Noche · Citas",
+  "forma": "redondo",
+  "liquido": "#4A2A1E"
  }
 }
